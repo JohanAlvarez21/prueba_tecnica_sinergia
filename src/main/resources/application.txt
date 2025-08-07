@@ -1,0 +1,28 @@
+ # ===============================
+# =   CONFIGURACIÓN DE H2       =
+# ===============================
+spring.datasource.url=jdbc:h2:mem:testdb
+spring.datasource.driver-class-name=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=
+
+# ===============================
+# = JPA / HIBERNATE CONFIG      =
+# ===============================
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
+
+# crea las tablas al iniciar la app (cada vez)
+spring.jpa.hibernate.ddl-auto=create
+
+spring.jpa.show-sql=true
+
+# ===============================
+# = H2 Console (opcional)       =
+# ===============================
+spring.h2.console.enabled=true
+spring.h2.console.path=/h2-console
+
+
+# Puerto del servidor Spring Boot (opcional)
+server.port=8080
+spring.application.name=gestionLogistica
